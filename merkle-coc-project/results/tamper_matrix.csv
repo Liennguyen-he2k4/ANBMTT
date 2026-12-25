@@ -1,0 +1,7 @@
+scenario,trials,baseline_detected,baseline_tdr,merkle_detected,merkle_tdr
+A1_FieldModification,3,3,1.0,3,1.0
+A2_RehashForgery,3,0,0.0,3,1.0
+A3_RowDeletion,3,0,0.0,3,1.0
+A4_EventReordering,3,0,0.0,3,1.0
+A5_UnauthorizedRBAC,3,0,0.0,3,1.0
+A6_SignatureForgery,3,0,0.0,3,1.0

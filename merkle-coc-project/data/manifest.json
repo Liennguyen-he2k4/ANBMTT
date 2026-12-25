@@ -1,0 +1,32 @@
+{
+  "dataset_file": "data/adf_fp.csv",
+  "source_note": "User-supplied Anti-Forensics / Digital Forensics event log dataset (adf_fp.csv); course rubric: No mandatory dataset.",
+  "license_and_terms": "Academic/coursework experimental evaluation only (local snapshot verified by SHA-256).",
+  "recorded_utc": "2026-12-15T02:59:29.498687+00:00",
+  "file_size_bytes": 868718,
+  "sha256_checksum": "22aee1a8173caaaad12ca3e50ef3a308f88f49a78eaafc0f07f590374cb17c85",
+  "num_rows": 9721,
+  "num_columns": 13,
+  "columns": [
+    "Timestamp",
+    "User",
+    "Action",
+    "File_Involved",
+    "Network_IP",
+    "Process_Name",
+    "Registry_Modified",
+    "Persistence_Technique",
+    "Log_Cleared",
+    "Timestomped",
+    "Encoded_Payload",
+    "Encrypted_Channel",
+    "Uses_Anti_Forensics"
+  ],
+  "exact_duplicate_rows": 0,
+  "empty_cells": 0,
+  "time_range": {
+    "min": "2025-04-09 16:05:00",
+    "max": "2025-04-16 14:44:00",
+    "unparsed_timestamps": 0
+  }
+}

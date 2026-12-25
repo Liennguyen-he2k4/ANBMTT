@@ -1,0 +1,13 @@
+feature_mode,model,seed,val_locked_threshold,test_accuracy,test_precision,test_recall,test_f1,test_auroc,test_auprc,test_brier
+Clean_NoLeakage,LogisticRegression,42,0.2,1.0,1.0,1.0,1.0,1.0,1.0,0.0
+Clean_NoLeakage,LogisticRegression,1337,0.2,1.0,1.0,1.0,1.0,1.0,1.0,0.0
+Clean_NoLeakage,LogisticRegression,2025,0.2,1.0,1.0,1.0,1.0,1.0,1.0,0.0
+Clean_NoLeakage,RandomForest,42,0.21,1.0,1.0,1.0,1.0,1.0,1.0,0.0089
+Clean_NoLeakage,RandomForest,1337,0.22,1.0,1.0,1.0,1.0,1.0,1.0,0.0067
+Clean_NoLeakage,RandomForest,2025,0.24,1.0,1.0,1.0,1.0,1.0,1.0,0.0089
+With_ProxyFlags_Leakage,LogisticRegression,42,0.2,1.0,1.0,1.0,1.0,1.0,1.0,0.0
+With_ProxyFlags_Leakage,LogisticRegression,1337,0.2,1.0,1.0,1.0,1.0,1.0,1.0,0.0
+With_ProxyFlags_Leakage,LogisticRegression,2025,0.2,1.0,1.0,1.0,1.0,1.0,1.0,0.0
+With_ProxyFlags_Leakage,RandomForest,42,0.2,1.0,1.0,1.0,1.0,1.0,1.0,0.0049
+With_ProxyFlags_Leakage,RandomForest,1337,0.2,1.0,1.0,1.0,1.0,1.0,1.0,0.0044
+With_ProxyFlags_Leakage,RandomForest,2025,0.2,1.0,1.0,1.0,1.0,1.0,1.0,0.0058
